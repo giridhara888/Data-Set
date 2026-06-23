@@ -1,0 +1,1001 @@
+User_ID,Age,Primary_Platform,Daily_Usage_Hours,Main_Content_Type,Ad_Engagement,Conversion_Status,Monthly_Marketing_Spend_USD,Primary_Influence_Factor
+USR_0001,54,YouTube,1.4,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0002,44,Pinterest,2.1,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0003,30,LinkedIn,1.8,Professional/Career Content,Medium,Yes,40.74,B2B Sponsored Post
+USR_0004,58,YouTube,1.0,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0005,23,X (Twitter),3.5,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0006,36,Instagram,2.1,Reels,Low,No,0.0,None (No Conversion)
+USR_0007,54,Pinterest,2.4,Visual Moodboards,Medium,Yes,174.19,Visual Search Result
+USR_0008,34,TikTok,3.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0009,38,YouTube,4.3,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0010,26,Facebook,2.9,Family Updates/News,Medium,Yes,208.58,Marketplace/Sidebar Ad
+USR_0011,26,YouTube,3.2,Long-form Video,High,No,0.0,None (No Conversion)
+USR_0012,39,TikTok,2.8,Trends/Challenges,Low,Yes,64.22,Influencer Recommendation
+USR_0013,51,TikTok,2.2,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0014,55,Facebook,0.8,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0015,39,Instagram,3.7,Stories,Low,No,0.0,None (No Conversion)
+USR_0016,18,Pinterest,5.5,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0017,37,YouTube,2.8,Long-form Video,Medium,Yes,75.71,Mid-roll Ad
+USR_0018,17,Instagram,5.9,Reels,Medium,No,0.0,None (No Conversion)
+USR_0019,39,Facebook,3.6,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0020,59,TikTok,2.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0021,45,YouTube,1.2,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0022,53,Facebook,1.5,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0023,17,Instagram,4.5,Reels,Medium,No,0.0,None (No Conversion)
+USR_0024,36,TikTok,2.6,Trends/Challenges,High,Yes,73.2,Influencer Recommendation
+USR_0025,48,X (Twitter),0.7,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0026,27,TikTok,3.9,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0027,37,YouTube,2.3,Long-form Video,High,No,0.0,None (No Conversion)
+USR_0028,59,TikTok,2.2,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0029,40,TikTok,2.9,Short-form Video,Medium,Yes,363.57,Influencer Recommendation
+USR_0030,64,TikTok,2.8,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0031,42,TikTok,1.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0032,57,Instagram,2.2,Reels,Medium,No,0.0,None (No Conversion)
+USR_0033,43,YouTube,1.0,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0034,31,Instagram,1.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0035,30,Instagram,3.0,Reels,Low,No,0.0,None (No Conversion)
+USR_0036,62,Instagram,1.2,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0037,59,Instagram,1.3,Reels,Medium,No,0.0,None (No Conversion)
+USR_0038,18,TikTok,5.2,Trends/Challenges,Medium,Yes,80.66,Influencer Recommendation
+USR_0039,52,YouTube,1.4,Tutorials/Reviews,High,Yes,148.31,Mid-roll Ad
+USR_0040,22,Facebook,3.6,Family Updates/News,Medium,Yes,83.31,Marketplace/Sidebar Ad
+USR_0041,36,Instagram,2.7,Stories,High,Yes,199.68,Sponsored Story
+USR_0042,24,LinkedIn,4.8,Industry News,Medium,Yes,39.88,B2B Sponsored Post
+USR_0043,54,Facebook,1.7,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0044,33,TikTok,2.7,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0045,19,X (Twitter),4.3,Memes/News Updates,High,No,0.0,None (No Conversion)
+USR_0046,40,Pinterest,0.8,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0047,29,Instagram,1.7,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0048,24,TikTok,5.8,Short-form Video,High,Yes,67.68,Influencer Recommendation
+USR_0049,41,X (Twitter),1.0,Trending Discussions,Medium,No,0.0,None (No Conversion)
+USR_0050,17,YouTube,4.0,Tutorials/Reviews,High,Yes,218.83,Mid-roll Ad
+USR_0051,35,Instagram,3.2,Stories,Medium,No,0.0,None (No Conversion)
+USR_0052,43,Facebook,1.7,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0053,62,Facebook,1.8,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0054,22,Facebook,3.7,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0055,59,Facebook,1.0,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0056,23,Facebook,3.7,Family Updates/News,High,Yes,96.21,Community Group Suggestion
+USR_0057,62,Instagram,0.8,Influencer Posts,Medium,Yes,103.01,Targeted Feed Ad
+USR_0058,50,Instagram,1.8,Influencer Posts,Medium,Yes,450.12,Targeted Feed Ad
+USR_0059,29,YouTube,4.1,Tutorials/Reviews,High,Yes,69.19,Product Review Video
+USR_0060,32,LinkedIn,2.8,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0061,51,TikTok,2.6,Trends/Challenges,High,Yes,289.79,Influencer Recommendation
+USR_0062,55,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0063,19,YouTube,5.5,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0064,17,TikTok,4.6,Short-form Video,Medium,Yes,48.44,TikTok Shop/Viral Trend
+USR_0065,21,YouTube,5.1,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0066,57,LinkedIn,1.0,Industry News,Low,Yes,200.84,Thought Leadership Article
+USR_0067,19,YouTube,4.0,Long-form Video,High,Yes,58.97,Mid-roll Ad
+USR_0068,44,TikTok,1.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0069,33,TikTok,4.4,Short-form Video,Medium,Yes,95.9,Influencer Recommendation
+USR_0070,41,YouTube,1.5,Long-form Video,Low,Yes,95.98,Product Review Video
+USR_0071,59,TikTok,1.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0072,49,TikTok,1.8,Short-form Video,Medium,Yes,156.4,Influencer Recommendation
+USR_0073,25,TikTok,4.0,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0074,51,Instagram,1.7,Reels,Low,No,0.0,None (No Conversion)
+USR_0075,29,Instagram,3.2,Stories,Low,No,0.0,None (No Conversion)
+USR_0076,46,TikTok,1.4,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0077,63,TikTok,2.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0078,30,TikTok,2.8,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0079,23,Facebook,5.5,Community Groups,High,Yes,164.43,Marketplace/Sidebar Ad
+USR_0080,29,YouTube,3.6,Long-form Video,High,Yes,64.13,Product Review Video
+USR_0081,38,Instagram,2.0,Reels,Low,No,0.0,None (No Conversion)
+USR_0082,55,LinkedIn,0.2,Professional/Career Content,High,Yes,37.96,Thought Leadership Article
+USR_0083,36,TikTok,2.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0084,31,Facebook,2.4,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0085,60,YouTube,1.5,Long-form Video,High,Yes,84.38,Product Review Video
+USR_0086,33,Pinterest,3.1,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0087,62,Facebook,1.5,Family Updates/News,High,Yes,252.87,Marketplace/Sidebar Ad
+USR_0088,39,YouTube,2.7,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0089,41,Facebook,0.8,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0090,40,Instagram,0.8,Reels,Low,No,0.0,None (No Conversion)
+USR_0091,60,Instagram,2.2,Influencer Posts,Medium,Yes,217.65,Sponsored Story
+USR_0092,56,YouTube,1.5,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0093,44,TikTok,2.3,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0094,30,Facebook,3.5,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0095,60,Instagram,1.7,Reels,Low,No,0.0,None (No Conversion)
+USR_0096,16,TikTok,6.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0097,40,TikTok,1.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0098,22,TikTok,6.4,Trends/Challenges,High,Yes,19.82,TikTok Shop/Viral Trend
+USR_0099,24,YouTube,3.9,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0100,39,TikTok,2.3,Short-form Video,High,Yes,417.7,TikTok Shop/Viral Trend
+USR_0101,16,TikTok,5.5,Short-form Video,High,Yes,53.52,TikTok Shop/Viral Trend
+USR_0102,59,TikTok,2.9,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0103,23,TikTok,5.9,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0104,39,Facebook,1.7,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0105,26,Instagram,2.2,Stories,Low,No,0.0,None (No Conversion)
+USR_0106,32,YouTube,4.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0107,23,YouTube,4.3,Long-form Video,Medium,Yes,62.53,Product Review Video
+USR_0108,50,YouTube,2.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0109,50,YouTube,2.7,Tutorials/Reviews,Medium,Yes,140.74,Product Review Video
+USR_0110,48,Facebook,1.5,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0111,20,X (Twitter),4.2,Trending Discussions,Medium,No,0.0,None (No Conversion)
+USR_0112,57,TikTok,1.9,Trends/Challenges,Medium,Yes,48.54,Influencer Recommendation
+USR_0113,54,Instagram,1.0,Stories,Medium,No,0.0,None (No Conversion)
+USR_0114,56,TikTok,2.8,Trends/Challenges,Low,Yes,104.19,Influencer Recommendation
+USR_0115,43,Instagram,1.4,Reels,Low,No,0.0,None (No Conversion)
+USR_0116,22,YouTube,6.1,Long-form Video,High,Yes,128.58,Product Review Video
+USR_0117,24,X (Twitter),3.3,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0118,23,Instagram,6.0,Stories,High,Yes,31.87,Sponsored Story
+USR_0119,27,Instagram,2.6,Influencer Posts,Medium,Yes,28.63,Targeted Feed Ad
+USR_0120,49,Instagram,0.6,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0121,48,YouTube,1.1,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0122,63,YouTube,2.5,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0123,38,Instagram,3.1,Stories,Medium,No,0.0,None (No Conversion)
+USR_0124,39,X (Twitter),3.5,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0125,52,Facebook,0.7,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0126,50,Instagram,0.6,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0127,59,YouTube,2.0,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0128,55,Facebook,1.3,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0129,37,TikTok,3.2,Short-form Video,Medium,Yes,334.34,TikTok Shop/Viral Trend
+USR_0130,42,Instagram,2.5,Stories,Medium,Yes,25.79,Influencer Endorsement
+USR_0131,50,Instagram,2.4,Reels,Medium,No,0.0,None (No Conversion)
+USR_0132,16,Instagram,5.8,Stories,Medium,Yes,44.95,Targeted Feed Ad
+USR_0133,50,Facebook,2.1,Community Groups,Medium,Yes,268.95,Marketplace/Sidebar Ad
+USR_0134,52,X (Twitter),1.2,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0135,62,Instagram,1.3,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0136,29,Instagram,2.9,Reels,High,Yes,37.05,Targeted Feed Ad
+USR_0137,18,Instagram,5.5,Influencer Posts,High,Yes,323.8,Targeted Feed Ad
+USR_0138,16,Instagram,3.2,Influencer Posts,Medium,Yes,70.29,Sponsored Story
+USR_0139,20,Facebook,4.3,Community Groups,High,No,0.0,None (No Conversion)
+USR_0140,41,TikTok,1.2,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0141,29,TikTok,3.3,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0142,54,Instagram,2.3,Influencer Posts,Low,Yes,165.21,Targeted Feed Ad
+USR_0143,42,YouTube,2.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0144,24,TikTok,4.2,Trends/Challenges,Medium,Yes,90.78,Influencer Recommendation
+USR_0145,30,Facebook,3.9,Community Groups,High,No,0.0,None (No Conversion)
+USR_0146,30,Instagram,3.2,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0147,41,Facebook,0.5,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0148,57,YouTube,1.5,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0149,28,Instagram,2.2,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0150,47,TikTok,1.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0151,54,LinkedIn,1.9,Industry News,Low,No,0.0,None (No Conversion)
+USR_0152,64,X (Twitter),1.5,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0153,47,TikTok,2.8,Trends/Challenges,High,Yes,29.42,TikTok Shop/Viral Trend
+USR_0154,19,TikTok,4.5,Trends/Challenges,Medium,Yes,18.62,Influencer Recommendation
+USR_0155,45,X (Twitter),0.8,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0156,52,YouTube,1.9,Long-form Video,Medium,Yes,40.88,Product Review Video
+USR_0157,38,Instagram,1.8,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0158,54,X (Twitter),1.5,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0159,60,Instagram,2.3,Stories,Medium,No,0.0,None (No Conversion)
+USR_0160,30,YouTube,3.3,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0161,58,Instagram,1.7,Stories,Low,No,0.0,None (No Conversion)
+USR_0162,44,Instagram,0.8,Reels,High,Yes,83.86,Influencer Endorsement
+USR_0163,51,TikTok,1.1,Trends/Challenges,Medium,Yes,92.18,TikTok Shop/Viral Trend
+USR_0164,28,Facebook,1.8,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0165,47,Instagram,1.7,Reels,Medium,Yes,193.32,Sponsored Story
+USR_0166,22,Instagram,3.3,Influencer Posts,Low,Yes,23.9,Sponsored Story
+USR_0167,37,Instagram,2.4,Stories,Low,No,0.0,None (No Conversion)
+USR_0168,43,TikTok,2.1,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0169,17,Pinterest,4.2,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0170,57,TikTok,1.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0171,60,YouTube,1.5,Long-form Video,Medium,Yes,117.44,Product Review Video
+USR_0172,21,LinkedIn,5.3,Industry News,High,Yes,72.52,B2B Sponsored Post
+USR_0173,43,TikTok,2.4,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0174,43,Instagram,1.5,Reels,Medium,No,0.0,None (No Conversion)
+USR_0175,59,Instagram,0.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0176,59,TikTok,3.0,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0177,35,TikTok,3.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0178,45,TikTok,1.6,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0179,26,Facebook,3.7,Family Updates/News,Medium,Yes,36.66,Community Group Suggestion
+USR_0180,43,TikTok,1.5,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0181,40,TikTok,2.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0182,54,YouTube,2.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0183,48,TikTok,1.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0184,16,Facebook,5.9,Family Updates/News,High,No,0.0,None (No Conversion)
+USR_0185,42,YouTube,2.5,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0186,28,Instagram,2.9,Stories,High,No,0.0,None (No Conversion)
+USR_0187,56,YouTube,1.4,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0188,18,TikTok,3.7,Short-form Video,High,Yes,178.81,TikTok Shop/Viral Trend
+USR_0189,54,TikTok,1.6,Short-form Video,High,Yes,194.18,TikTok Shop/Viral Trend
+USR_0190,21,TikTok,5.8,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0191,23,TikTok,4.3,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0192,42,Facebook,1.6,Family Updates/News,Low,Yes,130.02,Community Group Suggestion
+USR_0193,24,Instagram,5.2,Stories,Medium,No,0.0,None (No Conversion)
+USR_0194,52,TikTok,1.2,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0195,48,Instagram,1.9,Reels,Low,No,0.0,None (No Conversion)
+USR_0196,57,Facebook,0.7,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0197,59,Instagram,2.4,Reels,High,Yes,31.48,Influencer Endorsement
+USR_0198,39,LinkedIn,2.2,Professional/Career Content,High,Yes,103.24,B2B Sponsored Post
+USR_0199,30,TikTok,2.4,Trends/Challenges,High,Yes,112.18,TikTok Shop/Viral Trend
+USR_0200,47,Facebook,1.2,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0201,47,Pinterest,1.3,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0202,39,Facebook,3.4,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0203,56,LinkedIn,1.5,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0204,64,TikTok,2.2,Short-form Video,Low,Yes,376.02,Influencer Recommendation
+USR_0205,64,YouTube,1.2,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0206,27,Instagram,1.9,Stories,High,Yes,62.93,Targeted Feed Ad
+USR_0207,54,Instagram,0.7,Reels,Medium,No,0.0,None (No Conversion)
+USR_0208,17,TikTok,5.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0209,18,YouTube,6.1,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0210,64,TikTok,1.9,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0211,52,YouTube,1.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0212,64,LinkedIn,1.1,Industry News,High,Yes,61.53,Thought Leadership Article
+USR_0213,32,YouTube,4.0,Tutorials/Reviews,Medium,Yes,215.88,Product Review Video
+USR_0214,64,YouTube,2.5,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0215,17,Facebook,5.6,Community Groups,Medium,Yes,518.97,Community Group Suggestion
+USR_0216,17,Pinterest,3.8,DIY/Product Pins,Low,No,0.0,None (No Conversion)
+USR_0217,43,YouTube,1.4,Tutorials/Reviews,Medium,Yes,213.99,Product Review Video
+USR_0218,38,Facebook,3.7,Community Groups,Medium,Yes,34.48,Community Group Suggestion
+USR_0219,52,Pinterest,1.8,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0220,47,X (Twitter),1.1,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0221,48,Instagram,2.0,Reels,Low,No,0.0,None (No Conversion)
+USR_0222,16,TikTok,5.9,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0223,34,TikTok,3.5,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0224,17,Instagram,5.1,Influencer Posts,Medium,Yes,113.2,Sponsored Story
+USR_0225,59,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0226,41,Facebook,1.6,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0227,47,Facebook,1.5,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0228,21,Instagram,5.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0229,47,LinkedIn,1.7,Industry News,Low,No,0.0,None (No Conversion)
+USR_0230,19,YouTube,6.0,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0231,26,YouTube,2.0,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0232,32,X (Twitter),3.4,Trending Discussions,Medium,Yes,103.57,Trending Hashtag Promotion
+USR_0233,53,YouTube,2.5,Tutorials/Reviews,High,Yes,33.5,Mid-roll Ad
+USR_0234,39,TikTok,3.7,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0235,20,Facebook,5.3,Community Groups,High,Yes,21.82,Community Group Suggestion
+USR_0236,49,TikTok,2.7,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0237,21,Instagram,4.4,Reels,Medium,No,0.0,None (No Conversion)
+USR_0238,37,Facebook,2.8,Family Updates/News,High,Yes,95.3,Marketplace/Sidebar Ad
+USR_0239,26,TikTok,2.3,Short-form Video,Low,Yes,232.13,TikTok Shop/Viral Trend
+USR_0240,63,Facebook,1.3,Community Groups,High,Yes,57.93,Community Group Suggestion
+USR_0241,31,TikTok,3.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0242,48,LinkedIn,1.6,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0243,24,Instagram,3.7,Stories,Medium,No,0.0,None (No Conversion)
+USR_0244,21,Pinterest,3.4,DIY/Product Pins,High,Yes,195.26,Promoted Product Pin
+USR_0245,31,Facebook,3.2,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0246,44,Instagram,0.5,Reels,Low,No,0.0,None (No Conversion)
+USR_0247,18,YouTube,4.0,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0248,35,Pinterest,1.6,DIY/Product Pins,Medium,Yes,132.95,Promoted Product Pin
+USR_0249,51,TikTok,1.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0250,34,Instagram,2.0,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0251,41,TikTok,1.8,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0252,18,TikTok,4.7,Short-form Video,Medium,Yes,237.27,TikTok Shop/Viral Trend
+USR_0253,34,Facebook,3.7,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0254,35,YouTube,3.3,Long-form Video,High,Yes,117.88,Mid-roll Ad
+USR_0255,47,TikTok,2.4,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0256,22,Instagram,3.3,Influencer Posts,Medium,Yes,257.83,Sponsored Story
+USR_0257,56,YouTube,1.5,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0258,48,TikTok,2.4,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0259,55,Instagram,0.6,Stories,Low,No,0.0,None (No Conversion)
+USR_0260,54,LinkedIn,1.0,Industry News,Low,No,0.0,None (No Conversion)
+USR_0261,33,YouTube,3.5,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0262,55,YouTube,2.2,Tutorials/Reviews,High,Yes,26.57,Product Review Video
+USR_0263,16,Facebook,3.1,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0264,26,TikTok,2.8,Short-form Video,High,Yes,72.29,Influencer Recommendation
+USR_0265,43,Facebook,1.8,Community Groups,Medium,Yes,154.87,Community Group Suggestion
+USR_0266,40,TikTok,1.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0267,38,Instagram,3.2,Reels,High,Yes,51.37,Influencer Endorsement
+USR_0268,46,TikTok,2.5,Trends/Challenges,Medium,Yes,62.29,TikTok Shop/Viral Trend
+USR_0269,45,TikTok,3.0,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0270,57,YouTube,1.4,Tutorials/Reviews,Medium,Yes,54.71,Product Review Video
+USR_0271,50,Instagram,2.2,Stories,Low,No,0.0,None (No Conversion)
+USR_0272,22,Instagram,4.6,Influencer Posts,Medium,Yes,54.02,Sponsored Story
+USR_0273,31,Instagram,2.4,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0274,41,Instagram,0.7,Reels,Low,Yes,31.31,Sponsored Story
+USR_0275,63,Facebook,2.0,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0276,64,Instagram,1.0,Stories,High,Yes,236.14,Sponsored Story
+USR_0277,17,YouTube,4.6,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0278,16,TikTok,3.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0279,63,YouTube,2.6,Tutorials/Reviews,Medium,Yes,53.36,Product Review Video
+USR_0280,27,Facebook,3.4,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0281,20,TikTok,5.7,Trends/Challenges,Medium,Yes,23.22,TikTok Shop/Viral Trend
+USR_0282,52,Facebook,1.1,Family Updates/News,High,Yes,104.63,Community Group Suggestion
+USR_0283,47,TikTok,1.3,Short-form Video,Medium,Yes,146.29,Influencer Recommendation
+USR_0284,24,TikTok,5.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0285,56,X (Twitter),1.5,Memes/News Updates,Medium,Yes,75.99,Brand Tweet
+USR_0286,50,Instagram,0.9,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0287,34,Instagram,3.2,Reels,Low,No,0.0,None (No Conversion)
+USR_0288,63,Facebook,2.5,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0289,31,Instagram,3.4,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0290,18,Facebook,5.2,Family Updates/News,High,No,0.0,None (No Conversion)
+USR_0291,35,TikTok,4.4,Short-form Video,High,Yes,211.92,TikTok Shop/Viral Trend
+USR_0292,39,X (Twitter),2.0,Memes/News Updates,Medium,Yes,78.39,Trending Hashtag Promotion
+USR_0293,48,YouTube,2.1,Tutorials/Reviews,High,Yes,28.23,Product Review Video
+USR_0294,39,YouTube,4.4,Tutorials/Reviews,High,Yes,192.45,Mid-roll Ad
+USR_0295,26,X (Twitter),1.9,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0296,64,TikTok,2.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0297,23,X (Twitter),4.8,Trending Discussions,Medium,Yes,45.69,Trending Hashtag Promotion
+USR_0298,51,Instagram,1.7,Influencer Posts,Low,Yes,119.51,Targeted Feed Ad
+USR_0299,53,TikTok,2.4,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0300,55,Instagram,2.4,Stories,High,Yes,70.37,Sponsored Story
+USR_0301,35,TikTok,4.0,Short-form Video,Medium,Yes,47.84,TikTok Shop/Viral Trend
+USR_0302,50,Instagram,0.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0303,63,Facebook,2.2,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0304,40,Facebook,1.0,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0305,50,X (Twitter),1.3,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0306,40,Instagram,1.4,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0307,44,YouTube,2.0,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0308,33,TikTok,3.1,Short-form Video,High,Yes,102.24,TikTok Shop/Viral Trend
+USR_0309,61,TikTok,2.9,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0310,33,TikTok,3.8,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0311,17,TikTok,5.4,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0312,50,YouTube,1.1,Tutorials/Reviews,High,Yes,42.04,Mid-roll Ad
+USR_0313,31,YouTube,4.3,Long-form Video,Medium,Yes,139.95,Mid-roll Ad
+USR_0314,56,TikTok,2.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0315,51,Instagram,2.1,Reels,Low,No,0.0,None (No Conversion)
+USR_0316,48,Instagram,0.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0317,19,Instagram,3.2,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0318,48,Pinterest,1.0,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0319,29,Instagram,1.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0320,36,Instagram,2.5,Reels,Low,No,0.0,None (No Conversion)
+USR_0321,63,TikTok,2.8,Trends/Challenges,High,Yes,104.11,Influencer Recommendation
+USR_0322,35,Facebook,2.7,Community Groups,Medium,Yes,400.13,Community Group Suggestion
+USR_0323,23,Pinterest,3.0,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0324,22,Facebook,3.8,Community Groups,Medium,Yes,107.06,Community Group Suggestion
+USR_0325,18,YouTube,3.6,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0326,32,TikTok,2.1,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0327,48,Instagram,1.1,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0328,63,X (Twitter),1.1,Trending Discussions,Medium,No,0.0,None (No Conversion)
+USR_0329,27,Facebook,3.5,Family Updates/News,Low,Yes,26.26,Community Group Suggestion
+USR_0330,37,YouTube,4.4,Long-form Video,High,Yes,55.79,Mid-roll Ad
+USR_0331,37,Facebook,2.4,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0332,61,YouTube,1.9,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0333,45,YouTube,2.7,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0334,53,Pinterest,1.0,DIY/Product Pins,Medium,Yes,121.24,Visual Search Result
+USR_0335,53,LinkedIn,0.3,Professional/Career Content,Medium,Yes,143.67,B2B Sponsored Post
+USR_0336,60,YouTube,2.7,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0337,23,YouTube,3.6,Tutorials/Reviews,Medium,Yes,22.28,Mid-roll Ad
+USR_0338,42,Instagram,1.7,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0339,42,YouTube,2.1,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0340,49,Instagram,1.2,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0341,36,YouTube,2.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0342,45,Pinterest,2.0,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0343,48,YouTube,1.2,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0344,43,TikTok,1.5,Short-form Video,Low,Yes,58.49,TikTok Shop/Viral Trend
+USR_0345,62,TikTok,2.5,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0346,48,Instagram,1.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0347,20,Facebook,3.4,Community Groups,Medium,Yes,166.34,Marketplace/Sidebar Ad
+USR_0348,63,Instagram,2.3,Stories,Low,No,0.0,None (No Conversion)
+USR_0349,34,Instagram,2.5,Stories,Medium,Yes,39.62,Targeted Feed Ad
+USR_0350,19,TikTok,6.0,Trends/Challenges,Medium,Yes,253.0,TikTok Shop/Viral Trend
+USR_0351,50,Facebook,2.1,Community Groups,Medium,Yes,104.36,Marketplace/Sidebar Ad
+USR_0352,64,Facebook,1.7,Community Groups,Low,Yes,273.5,Marketplace/Sidebar Ad
+USR_0353,32,Instagram,2.7,Reels,High,No,0.0,None (No Conversion)
+USR_0354,59,TikTok,3.0,Trends/Challenges,Medium,Yes,67.91,Influencer Recommendation
+USR_0355,43,TikTok,1.3,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0356,45,YouTube,2.5,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0357,44,YouTube,1.4,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0358,61,TikTok,1.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0359,21,YouTube,4.4,Long-form Video,High,Yes,44.03,Product Review Video
+USR_0360,50,TikTok,2.9,Short-form Video,High,Yes,45.9,TikTok Shop/Viral Trend
+USR_0361,56,LinkedIn,1.9,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0362,52,TikTok,1.4,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0363,39,TikTok,2.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0364,44,TikTok,2.4,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0365,64,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0366,61,Facebook,0.7,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0367,46,TikTok,2.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0368,50,YouTube,2.1,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0369,48,Facebook,2.5,Community Groups,Medium,Yes,60.14,Marketplace/Sidebar Ad
+USR_0370,36,TikTok,2.6,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0371,47,TikTok,1.8,Short-form Video,Medium,Yes,53.8,TikTok Shop/Viral Trend
+USR_0372,38,LinkedIn,2.4,Industry News,Medium,Yes,30.56,B2B Sponsored Post
+USR_0373,48,TikTok,2.6,Trends/Challenges,Medium,Yes,41.46,TikTok Shop/Viral Trend
+USR_0374,18,TikTok,5.1,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0375,33,Pinterest,3.0,Visual Moodboards,High,Yes,66.72,Visual Search Result
+USR_0376,40,Instagram,1.0,Stories,Medium,No,0.0,None (No Conversion)
+USR_0377,57,Instagram,2.2,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0378,46,TikTok,1.9,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0379,18,X (Twitter),3.4,Trending Discussions,Medium,Yes,237.49,Brand Tweet
+USR_0380,55,Instagram,1.8,Influencer Posts,Medium,Yes,48.49,Influencer Endorsement
+USR_0381,61,Instagram,0.9,Stories,Low,No,0.0,None (No Conversion)
+USR_0382,39,Instagram,1.7,Reels,High,Yes,183.76,Targeted Feed Ad
+USR_0383,47,Instagram,2.2,Reels,High,Yes,83.25,Influencer Endorsement
+USR_0384,62,Instagram,1.4,Reels,Medium,Yes,106.31,Influencer Endorsement
+USR_0385,37,TikTok,3.9,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0386,38,YouTube,2.7,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0387,17,Instagram,5.4,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0388,42,TikTok,1.2,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0389,57,Instagram,1.2,Stories,Medium,No,0.0,None (No Conversion)
+USR_0390,17,TikTok,6.4,Short-form Video,Medium,Yes,130.75,TikTok Shop/Viral Trend
+USR_0391,41,TikTok,2.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0392,32,Facebook,2.7,Family Updates/News,High,Yes,150.78,Community Group Suggestion
+USR_0393,55,Instagram,1.2,Stories,Medium,No,0.0,None (No Conversion)
+USR_0394,48,TikTok,2.7,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0395,24,Instagram,4.6,Influencer Posts,Medium,Yes,157.26,Targeted Feed Ad
+USR_0396,58,LinkedIn,1.5,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0397,63,YouTube,2.5,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0398,54,YouTube,1.0,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0399,44,Instagram,0.8,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0400,57,X (Twitter),1.8,Trending Discussions,Medium,Yes,35.2,Trending Hashtag Promotion
+USR_0401,41,Instagram,0.8,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0402,50,Instagram,1.0,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0403,40,TikTok,2.9,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0404,39,Instagram,2.9,Stories,Medium,No,0.0,None (No Conversion)
+USR_0405,28,X (Twitter),3.4,Memes/News Updates,High,No,0.0,None (No Conversion)
+USR_0406,22,Facebook,4.7,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0407,51,Instagram,1.6,Stories,Low,No,0.0,None (No Conversion)
+USR_0408,60,YouTube,1.2,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0409,35,Pinterest,2.4,Visual Moodboards,Medium,Yes,25.86,Visual Search Result
+USR_0410,16,LinkedIn,3.3,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0411,23,YouTube,4.7,Long-form Video,High,Yes,83.0,Mid-roll Ad
+USR_0412,61,LinkedIn,1.6,Professional/Career Content,Medium,Yes,60.87,B2B Sponsored Post
+USR_0413,31,Pinterest,2.4,Visual Moodboards,Medium,No,0.0,None (No Conversion)
+USR_0414,29,Facebook,2.6,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0415,27,Instagram,2.5,Influencer Posts,Medium,Yes,153.21,Influencer Endorsement
+USR_0416,38,TikTok,2.2,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0417,30,Facebook,2.6,Community Groups,Low,Yes,210.49,Community Group Suggestion
+USR_0418,43,Instagram,0.9,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0419,49,Facebook,0.9,Family Updates/News,Low,Yes,92.85,Community Group Suggestion
+USR_0420,17,Instagram,3.3,Reels,Low,No,0.0,None (No Conversion)
+USR_0421,47,Instagram,1.2,Stories,Low,No,0.0,None (No Conversion)
+USR_0422,38,TikTok,3.9,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0423,37,Instagram,2.2,Reels,High,Yes,330.56,Influencer Endorsement
+USR_0424,40,X (Twitter),1.1,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0425,37,Facebook,3.1,Community Groups,High,No,0.0,None (No Conversion)
+USR_0426,37,Facebook,2.0,Family Updates/News,Medium,Yes,362.06,Community Group Suggestion
+USR_0427,64,YouTube,2.8,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0428,57,Instagram,1.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0429,21,TikTok,4.8,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0430,30,YouTube,3.4,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0431,58,TikTok,1.3,Trends/Challenges,Medium,Yes,32.86,TikTok Shop/Viral Trend
+USR_0432,52,Instagram,1.7,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0433,48,TikTok,1.7,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0434,23,TikTok,6.2,Trends/Challenges,High,Yes,47.06,TikTok Shop/Viral Trend
+USR_0435,59,Pinterest,0.8,Visual Moodboards,High,Yes,57.23,Visual Search Result
+USR_0436,59,LinkedIn,1.0,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0437,20,TikTok,5.3,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0438,54,YouTube,1.1,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0439,19,Facebook,4.1,Family Updates/News,High,Yes,25.07,Community Group Suggestion
+USR_0440,21,Instagram,5.2,Influencer Posts,High,Yes,109.24,Influencer Endorsement
+USR_0441,60,LinkedIn,1.6,Industry News,Low,No,0.0,None (No Conversion)
+USR_0442,47,LinkedIn,0.6,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0443,45,TikTok,2.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0444,62,TikTok,2.9,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0445,50,Instagram,2.2,Stories,Medium,No,0.0,None (No Conversion)
+USR_0446,55,TikTok,1.2,Short-form Video,Medium,Yes,182.13,Influencer Recommendation
+USR_0447,31,Instagram,3.3,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0448,28,LinkedIn,1.8,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0449,57,Instagram,2.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0450,45,TikTok,2.0,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0451,34,X (Twitter),1.8,Memes/News Updates,High,No,0.0,None (No Conversion)
+USR_0452,32,Facebook,3.3,Community Groups,High,Yes,158.93,Community Group Suggestion
+USR_0453,34,Instagram,2.3,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0454,43,Instagram,2.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0455,41,Instagram,2.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0456,52,YouTube,2.3,Tutorials/Reviews,Medium,Yes,103.27,Product Review Video
+USR_0457,41,Instagram,0.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0458,38,TikTok,3.7,Short-form Video,Medium,Yes,79.54,Influencer Recommendation
+USR_0459,24,Pinterest,3.3,Visual Moodboards,High,Yes,168.94,Promoted Product Pin
+USR_0460,27,Instagram,1.6,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0461,16,LinkedIn,5.0,Professional/Career Content,High,Yes,135.76,Thought Leadership Article
+USR_0462,16,Pinterest,3.6,DIY/Product Pins,Medium,Yes,42.1,Visual Search Result
+USR_0463,62,Instagram,1.3,Reels,Medium,Yes,66.92,Targeted Feed Ad
+USR_0464,49,LinkedIn,1.9,Industry News,Low,No,0.0,None (No Conversion)
+USR_0465,47,TikTok,1.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0466,63,LinkedIn,0.6,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0467,40,YouTube,2.8,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0468,55,YouTube,1.2,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0469,60,TikTok,2.5,Trends/Challenges,Medium,Yes,59.29,TikTok Shop/Viral Trend
+USR_0470,16,LinkedIn,5.5,Professional/Career Content,High,No,0.0,None (No Conversion)
+USR_0471,31,Facebook,3.8,Family Updates/News,High,Yes,190.42,Marketplace/Sidebar Ad
+USR_0472,54,TikTok,2.3,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0473,20,LinkedIn,3.4,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0474,37,Instagram,2.1,Reels,Medium,Yes,176.01,Sponsored Story
+USR_0475,44,Instagram,2.1,Stories,Medium,Yes,74.04,Sponsored Story
+USR_0476,18,Instagram,5.6,Reels,Medium,Yes,30.15,Sponsored Story
+USR_0477,27,TikTok,3.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0478,41,Instagram,1.0,Reels,Low,No,0.0,None (No Conversion)
+USR_0479,31,X (Twitter),1.8,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0480,52,Instagram,0.7,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0481,37,YouTube,3.8,Long-form Video,Medium,Yes,31.91,Product Review Video
+USR_0482,44,Instagram,1.3,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0483,29,LinkedIn,3.3,Industry News,Low,No,0.0,None (No Conversion)
+USR_0484,43,Pinterest,2.0,DIY/Product Pins,Medium,Yes,569.92,Promoted Product Pin
+USR_0485,20,TikTok,4.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0486,62,LinkedIn,1.2,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0487,64,Instagram,1.4,Stories,Low,No,0.0,None (No Conversion)
+USR_0488,45,Facebook,1.7,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0489,61,Instagram,2.0,Stories,Medium,No,0.0,None (No Conversion)
+USR_0490,20,LinkedIn,4.9,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0491,27,Instagram,3.6,Reels,Medium,No,0.0,None (No Conversion)
+USR_0492,31,YouTube,2.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0493,41,Facebook,0.6,Family Updates/News,High,No,0.0,None (No Conversion)
+USR_0494,41,Instagram,2.0,Stories,Low,No,0.0,None (No Conversion)
+USR_0495,63,Instagram,0.7,Stories,Low,No,0.0,None (No Conversion)
+USR_0496,36,Instagram,2.3,Reels,Medium,Yes,82.89,Targeted Feed Ad
+USR_0497,54,TikTok,1.0,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0498,51,YouTube,2.4,Tutorials/Reviews,Medium,Yes,246.28,Mid-roll Ad
+USR_0499,48,Instagram,0.8,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0500,45,TikTok,2.3,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0501,52,Instagram,2.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0502,38,Facebook,1.7,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0503,25,Instagram,1.7,Reels,Low,No,0.0,None (No Conversion)
+USR_0504,20,Instagram,4.0,Stories,High,Yes,42.19,Targeted Feed Ad
+USR_0505,51,Instagram,2.2,Reels,Low,Yes,243.02,Influencer Endorsement
+USR_0506,49,TikTok,1.4,Short-form Video,High,Yes,479.23,TikTok Shop/Viral Trend
+USR_0507,46,Facebook,1.2,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0508,25,TikTok,2.2,Short-form Video,High,Yes,103.55,TikTok Shop/Viral Trend
+USR_0509,34,Instagram,3.4,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0510,47,Facebook,1.3,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0511,16,Facebook,5.3,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0512,20,Instagram,5.7,Reels,Medium,No,0.0,None (No Conversion)
+USR_0513,60,Facebook,1.0,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0514,19,X (Twitter),5.4,Trending Discussions,High,No,0.0,None (No Conversion)
+USR_0515,31,Instagram,1.6,Stories,Low,No,0.0,None (No Conversion)
+USR_0516,39,Facebook,3.7,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0517,31,YouTube,3.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0518,17,TikTok,6.1,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0519,64,Instagram,0.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0520,43,Instagram,0.8,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0521,47,LinkedIn,0.8,Industry News,Low,No,0.0,None (No Conversion)
+USR_0522,42,Pinterest,1.3,Visual Moodboards,High,Yes,30.94,Promoted Product Pin
+USR_0523,35,YouTube,2.6,Long-form Video,Medium,Yes,144.42,Mid-roll Ad
+USR_0524,39,TikTok,3.0,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0525,27,YouTube,2.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0526,50,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0527,48,TikTok,2.6,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0528,48,Instagram,1.5,Stories,High,No,0.0,None (No Conversion)
+USR_0529,58,Facebook,0.5,Community Groups,Medium,Yes,108.4,Marketplace/Sidebar Ad
+USR_0530,52,TikTok,1.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0531,27,Facebook,1.6,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0532,18,Instagram,5.9,Influencer Posts,Medium,Yes,27.75,Influencer Endorsement
+USR_0533,16,Instagram,3.4,Reels,Medium,No,0.0,None (No Conversion)
+USR_0534,48,Instagram,1.9,Reels,Medium,Yes,117.39,Sponsored Story
+USR_0535,55,TikTok,2.9,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0536,25,X (Twitter),3.6,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0537,58,Instagram,1.9,Stories,Low,No,0.0,None (No Conversion)
+USR_0538,59,LinkedIn,1.7,Industry News,Low,No,0.0,None (No Conversion)
+USR_0539,44,TikTok,3.0,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0540,28,Facebook,3.1,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0541,27,Instagram,2.9,Reels,Medium,No,0.0,None (No Conversion)
+USR_0542,46,Facebook,1.8,Community Groups,High,Yes,25.23,Marketplace/Sidebar Ad
+USR_0543,61,Facebook,1.6,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0544,17,Instagram,4.9,Influencer Posts,High,Yes,45.46,Targeted Feed Ad
+USR_0545,50,Instagram,1.4,Reels,Medium,No,0.0,None (No Conversion)
+USR_0546,38,LinkedIn,1.5,Industry News,Low,No,0.0,None (No Conversion)
+USR_0547,32,Pinterest,1.8,DIY/Product Pins,Low,No,0.0,None (No Conversion)
+USR_0548,41,Instagram,0.6,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0549,23,Facebook,3.8,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0550,44,LinkedIn,0.2,Professional/Career Content,High,No,0.0,None (No Conversion)
+USR_0551,41,LinkedIn,1.1,Industry News,Low,No,0.0,None (No Conversion)
+USR_0552,25,Pinterest,2.2,Visual Moodboards,Medium,No,0.0,None (No Conversion)
+USR_0553,41,Facebook,2.1,Community Groups,Medium,Yes,165.9,Community Group Suggestion
+USR_0554,49,TikTok,1.1,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0555,56,TikTok,1.5,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0556,22,TikTok,5.7,Short-form Video,Medium,Yes,78.18,Influencer Recommendation
+USR_0557,19,YouTube,5.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0558,60,Facebook,0.6,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0559,26,Instagram,3.7,Stories,Low,Yes,109.0,Targeted Feed Ad
+USR_0560,44,LinkedIn,1.8,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0561,51,YouTube,1.7,Long-form Video,Low,Yes,30.78,Product Review Video
+USR_0562,40,YouTube,1.7,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0563,36,TikTok,4.5,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0564,51,TikTok,2.3,Short-form Video,Medium,Yes,90.62,TikTok Shop/Viral Trend
+USR_0565,25,Instagram,2.8,Stories,Medium,No,0.0,None (No Conversion)
+USR_0566,52,Instagram,2.2,Stories,Medium,Yes,65.85,Sponsored Story
+USR_0567,24,Instagram,3.9,Reels,High,Yes,24.98,Sponsored Story
+USR_0568,39,Instagram,2.6,Stories,Low,Yes,30.96,Sponsored Story
+USR_0569,50,TikTok,1.5,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0570,64,TikTok,2.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0571,50,Instagram,1.6,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0572,63,Facebook,1.8,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0573,51,Instagram,1.0,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0574,33,X (Twitter),2.1,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0575,64,Pinterest,1.5,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0576,54,Instagram,2.0,Stories,Low,No,0.0,None (No Conversion)
+USR_0577,47,TikTok,2.1,Short-form Video,High,Yes,113.81,TikTok Shop/Viral Trend
+USR_0578,39,Instagram,1.6,Reels,Medium,No,0.0,None (No Conversion)
+USR_0579,38,YouTube,4.2,Long-form Video,High,No,0.0,None (No Conversion)
+USR_0580,47,YouTube,1.1,Tutorials/Reviews,Medium,Yes,314.03,Product Review Video
+USR_0581,52,Instagram,2.4,Influencer Posts,High,No,0.0,None (No Conversion)
+USR_0582,27,YouTube,2.1,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0583,64,Instagram,1.9,Reels,Medium,No,0.0,None (No Conversion)
+USR_0584,28,Instagram,1.7,Reels,Medium,No,0.0,None (No Conversion)
+USR_0585,38,YouTube,4.3,Long-form Video,High,Yes,44.65,Product Review Video
+USR_0586,40,TikTok,1.9,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0587,50,YouTube,1.3,Tutorials/Reviews,Low,Yes,37.35,Mid-roll Ad
+USR_0588,56,TikTok,1.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0589,45,Pinterest,0.8,Visual Moodboards,Medium,Yes,64.52,Visual Search Result
+USR_0590,32,Instagram,1.9,Stories,Low,No,0.0,None (No Conversion)
+USR_0591,64,TikTok,2.9,Short-form Video,Medium,Yes,185.6,TikTok Shop/Viral Trend
+USR_0592,35,YouTube,3.1,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0593,63,TikTok,2.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0594,40,Pinterest,1.8,DIY/Product Pins,Low,No,0.0,None (No Conversion)
+USR_0595,37,YouTube,3.7,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0596,28,YouTube,2.3,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0597,34,Facebook,2.1,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0598,64,X (Twitter),2.1,Memes/News Updates,High,Yes,88.51,Trending Hashtag Promotion
+USR_0599,51,LinkedIn,1.9,Industry News,Low,No,0.0,None (No Conversion)
+USR_0600,27,YouTube,2.7,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0601,56,Facebook,1.0,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0602,34,Instagram,2.7,Influencer Posts,High,Yes,222.75,Sponsored Story
+USR_0603,27,Instagram,4.0,Stories,Medium,No,0.0,None (No Conversion)
+USR_0604,24,YouTube,4.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0605,22,Instagram,4.2,Stories,High,Yes,123.54,Sponsored Story
+USR_0606,43,TikTok,2.8,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0607,29,Instagram,1.5,Reels,Low,No,0.0,None (No Conversion)
+USR_0608,46,TikTok,1.1,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0609,34,Facebook,3.0,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0610,62,X (Twitter),2.3,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0611,31,Instagram,2.1,Stories,High,Yes,92.45,Targeted Feed Ad
+USR_0612,20,TikTok,4.9,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0613,50,LinkedIn,0.9,Professional/Career Content,High,Yes,56.91,B2B Sponsored Post
+USR_0614,27,Instagram,2.7,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0615,40,Facebook,1.7,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0616,36,TikTok,3.2,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0617,51,TikTok,1.9,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0618,38,Pinterest,2.7,Visual Moodboards,Medium,No,0.0,None (No Conversion)
+USR_0619,31,Instagram,3.0,Influencer Posts,Medium,Yes,137.07,Sponsored Story
+USR_0620,54,YouTube,2.1,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0621,60,Facebook,2.2,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0622,57,Instagram,0.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0623,54,YouTube,2.7,Long-form Video,Medium,Yes,246.24,Product Review Video
+USR_0624,29,X (Twitter),3.6,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0625,46,Instagram,1.1,Stories,Low,No,0.0,None (No Conversion)
+USR_0626,20,LinkedIn,3.9,Professional/Career Content,Medium,Yes,40.97,B2B Sponsored Post
+USR_0627,50,YouTube,1.9,Long-form Video,High,No,0.0,None (No Conversion)
+USR_0628,38,YouTube,2.5,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0629,44,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0630,58,Instagram,0.6,Reels,Medium,No,0.0,None (No Conversion)
+USR_0631,26,X (Twitter),2.2,Trending Discussions,Medium,Yes,38.1,Trending Hashtag Promotion
+USR_0632,33,X (Twitter),3.5,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0633,62,YouTube,1.6,Long-form Video,High,Yes,154.41,Mid-roll Ad
+USR_0634,27,Facebook,3.5,Community Groups,High,No,0.0,None (No Conversion)
+USR_0635,24,YouTube,5.1,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0636,25,TikTok,4.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0637,59,YouTube,2.1,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0638,32,YouTube,2.1,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0639,53,YouTube,2.4,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0640,22,Facebook,3.1,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0641,61,TikTok,1.9,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0642,28,Instagram,3.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0643,55,Instagram,0.8,Stories,Medium,No,0.0,None (No Conversion)
+USR_0644,57,TikTok,1.8,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0645,24,YouTube,5.7,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0646,42,YouTube,2.8,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0647,17,YouTube,5.5,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0648,20,TikTok,4.3,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0649,44,YouTube,2.3,Long-form Video,High,Yes,52.38,Mid-roll Ad
+USR_0650,52,TikTok,1.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0651,53,TikTok,2.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0652,34,Facebook,3.9,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0653,23,LinkedIn,4.7,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0654,63,TikTok,2.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0655,60,Instagram,0.5,Reels,Low,No,0.0,None (No Conversion)
+USR_0656,16,Instagram,5.2,Reels,Medium,Yes,23.26,Targeted Feed Ad
+USR_0657,37,Instagram,3.6,Stories,Medium,No,0.0,None (No Conversion)
+USR_0658,32,YouTube,2.1,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0659,22,TikTok,6.1,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0660,40,TikTok,1.5,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0661,60,TikTok,2.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0662,19,Instagram,5.4,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0663,51,TikTok,2.3,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0664,21,Instagram,3.3,Stories,Low,No,0.0,None (No Conversion)
+USR_0665,46,TikTok,2.2,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0666,34,Instagram,2.9,Reels,High,Yes,98.75,Influencer Endorsement
+USR_0667,59,Facebook,2.3,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0668,54,Instagram,1.3,Stories,Low,No,0.0,None (No Conversion)
+USR_0669,42,Pinterest,1.1,Visual Moodboards,Medium,No,0.0,None (No Conversion)
+USR_0670,25,TikTok,3.9,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0671,41,Facebook,1.3,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0672,34,YouTube,3.6,Long-form Video,Medium,Yes,107.63,Product Review Video
+USR_0673,54,Facebook,1.8,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0674,18,Facebook,5.7,Family Updates/News,Medium,Yes,38.31,Community Group Suggestion
+USR_0675,60,TikTok,2.2,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0676,28,TikTok,3.3,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0677,43,TikTok,1.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0678,35,YouTube,2.3,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0679,43,Instagram,0.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0680,23,TikTok,4.0,Trends/Challenges,Medium,Yes,93.64,TikTok Shop/Viral Trend
+USR_0681,56,YouTube,2.3,Tutorials/Reviews,High,Yes,40.2,Mid-roll Ad
+USR_0682,54,YouTube,2.5,Long-form Video,Medium,Yes,133.2,Product Review Video
+USR_0683,16,Facebook,4.6,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0684,18,YouTube,6.0,Tutorials/Reviews,High,Yes,43.46,Product Review Video
+USR_0685,28,Pinterest,4.0,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0686,43,Instagram,2.1,Reels,Low,No,0.0,None (No Conversion)
+USR_0687,64,TikTok,2.4,Trends/Challenges,Medium,Yes,30.56,Influencer Recommendation
+USR_0688,40,TikTok,2.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0689,48,TikTok,1.9,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0690,53,Facebook,0.7,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0691,21,Instagram,4.2,Reels,Medium,No,0.0,None (No Conversion)
+USR_0692,59,Facebook,2.3,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0693,60,TikTok,2.6,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0694,47,YouTube,1.4,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0695,60,YouTube,1.9,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0696,62,TikTok,2.6,Short-form Video,Medium,Yes,89.73,TikTok Shop/Viral Trend
+USR_0697,36,TikTok,2.2,Short-form Video,High,Yes,58.13,Influencer Recommendation
+USR_0698,31,TikTok,3.0,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0699,36,Instagram,3.6,Stories,Medium,No,0.0,None (No Conversion)
+USR_0700,26,TikTok,3.0,Short-form Video,Medium,Yes,51.67,Influencer Recommendation
+USR_0701,52,Instagram,0.7,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0702,51,TikTok,2.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0703,50,YouTube,2.7,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0704,34,YouTube,3.5,Tutorials/Reviews,High,Yes,128.68,Product Review Video
+USR_0705,35,YouTube,2.6,Tutorials/Reviews,Medium,Yes,91.55,Mid-roll Ad
+USR_0706,33,Instagram,2.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0707,62,YouTube,1.9,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0708,56,TikTok,2.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0709,64,TikTok,2.5,Trends/Challenges,Medium,Yes,38.13,TikTok Shop/Viral Trend
+USR_0710,29,LinkedIn,1.2,Professional/Career Content,Medium,Yes,217.0,B2B Sponsored Post
+USR_0711,30,Instagram,3.7,Influencer Posts,High,Yes,137.11,Targeted Feed Ad
+USR_0712,46,YouTube,1.0,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0713,16,YouTube,4.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0714,18,TikTok,3.6,Short-form Video,Medium,Yes,58.05,Influencer Recommendation
+USR_0715,31,Instagram,2.5,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0716,38,Instagram,2.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0717,26,LinkedIn,2.3,Industry News,Low,No,0.0,None (No Conversion)
+USR_0718,27,TikTok,2.4,Short-form Video,High,Yes,37.94,Influencer Recommendation
+USR_0719,25,TikTok,3.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0720,47,TikTok,1.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0721,31,YouTube,3.9,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0722,23,Instagram,5.8,Influencer Posts,High,Yes,84.27,Targeted Feed Ad
+USR_0723,53,TikTok,1.7,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0724,27,YouTube,3.3,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0725,39,X (Twitter),2.4,Memes/News Updates,Medium,Yes,27.74,Brand Tweet
+USR_0726,43,Instagram,0.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0727,23,TikTok,4.7,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0728,43,TikTok,2.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0729,51,YouTube,2.2,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0730,41,TikTok,1.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0731,23,TikTok,6.0,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0732,43,Facebook,1.6,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0733,43,YouTube,2.7,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0734,52,TikTok,2.2,Short-form Video,Low,Yes,33.57,TikTok Shop/Viral Trend
+USR_0735,56,LinkedIn,1.1,Industry News,Low,No,0.0,None (No Conversion)
+USR_0736,51,YouTube,1.2,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0737,42,TikTok,1.3,Short-form Video,High,Yes,224.12,TikTok Shop/Viral Trend
+USR_0738,32,Instagram,3.9,Stories,Medium,Yes,72.01,Influencer Endorsement
+USR_0739,24,Pinterest,3.7,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0740,48,Instagram,2.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0741,35,Instagram,2.8,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0742,28,Instagram,1.8,Stories,Low,No,0.0,None (No Conversion)
+USR_0743,43,YouTube,1.2,Long-form Video,High,Yes,32.43,Product Review Video
+USR_0744,63,Instagram,0.9,Reels,Low,No,0.0,None (No Conversion)
+USR_0745,44,Instagram,2.4,Influencer Posts,Medium,Yes,150.67,Targeted Feed Ad
+USR_0746,28,Instagram,2.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0747,61,Instagram,1.3,Reels,Medium,No,0.0,None (No Conversion)
+USR_0748,50,YouTube,1.6,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0749,21,YouTube,3.9,Long-form Video,High,Yes,93.17,Product Review Video
+USR_0750,33,TikTok,3.2,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0751,20,TikTok,3.9,Short-form Video,Medium,Yes,73.11,Influencer Recommendation
+USR_0752,62,YouTube,2.7,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0753,40,Instagram,1.2,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0754,17,TikTok,4.6,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0755,25,Pinterest,2.7,Visual Moodboards,Medium,No,0.0,None (No Conversion)
+USR_0756,45,YouTube,1.9,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0757,60,Instagram,2.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0758,20,TikTok,5.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0759,48,TikTok,1.2,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0760,16,TikTok,5.3,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0761,33,Instagram,1.9,Reels,Low,No,0.0,None (No Conversion)
+USR_0762,47,Instagram,0.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0763,62,Instagram,2.4,Reels,Low,No,0.0,None (No Conversion)
+USR_0764,64,X (Twitter),2.0,Memes/News Updates,Low,Yes,469.9,Trending Hashtag Promotion
+USR_0765,26,Facebook,4.0,Community Groups,Medium,Yes,119.51,Marketplace/Sidebar Ad
+USR_0766,36,Instagram,2.7,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0767,41,Instagram,1.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0768,40,Facebook,0.8,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0769,37,Instagram,2.1,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0770,42,Instagram,2.2,Reels,Low,No,0.0,None (No Conversion)
+USR_0771,64,Pinterest,1.2,DIY/Product Pins,Low,No,0.0,None (No Conversion)
+USR_0772,28,Instagram,3.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0773,48,YouTube,2.4,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0774,49,Pinterest,0.9,DIY/Product Pins,Medium,No,0.0,None (No Conversion)
+USR_0775,56,TikTok,2.0,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0776,50,Instagram,1.9,Stories,Low,No,0.0,None (No Conversion)
+USR_0777,16,Instagram,3.7,Stories,Medium,Yes,18.06,Targeted Feed Ad
+USR_0778,36,Facebook,3.6,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0779,63,LinkedIn,1.1,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0780,21,Facebook,3.5,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0781,43,Instagram,1.7,Influencer Posts,Medium,Yes,36.23,Influencer Endorsement
+USR_0782,32,Facebook,4.0,Family Updates/News,Medium,Yes,157.99,Marketplace/Sidebar Ad
+USR_0783,20,X (Twitter),3.5,Trending Discussions,Medium,No,0.0,None (No Conversion)
+USR_0784,46,YouTube,2.6,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0785,20,X (Twitter),3.6,Trending Discussions,Low,No,0.0,None (No Conversion)
+USR_0786,53,Facebook,2.1,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0787,18,YouTube,5.7,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0788,38,YouTube,2.8,Long-form Video,High,Yes,216.75,Product Review Video
+USR_0789,52,TikTok,1.7,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0790,52,Instagram,2.1,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0791,25,YouTube,3.2,Long-form Video,Medium,Yes,56.75,Mid-roll Ad
+USR_0792,25,TikTok,3.8,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0793,34,LinkedIn,1.4,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0794,32,Pinterest,3.6,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0795,36,Facebook,3.3,Community Groups,High,No,0.0,None (No Conversion)
+USR_0796,29,Instagram,3.8,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0797,24,Instagram,3.4,Stories,Medium,No,0.0,None (No Conversion)
+USR_0798,61,Instagram,1.7,Influencer Posts,Medium,Yes,193.71,Targeted Feed Ad
+USR_0799,16,YouTube,5.3,Tutorials/Reviews,Medium,Yes,91.85,Mid-roll Ad
+USR_0800,60,Facebook,1.2,Family Updates/News,High,Yes,80.82,Community Group Suggestion
+USR_0801,28,X (Twitter),2.6,Memes/News Updates,Medium,No,0.0,None (No Conversion)
+USR_0802,19,TikTok,3.6,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0803,16,LinkedIn,4.7,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0804,64,LinkedIn,1.1,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0805,55,TikTok,1.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0806,47,LinkedIn,1.4,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0807,49,TikTok,1.9,Trends/Challenges,Medium,Yes,32.52,Influencer Recommendation
+USR_0808,43,Instagram,0.6,Reels,Medium,Yes,294.72,Targeted Feed Ad
+USR_0809,46,YouTube,2.9,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0810,23,TikTok,6.3,Short-form Video,Medium,Yes,63.74,Influencer Recommendation
+USR_0811,54,YouTube,2.0,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0812,41,YouTube,1.2,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0813,49,YouTube,2.5,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0814,18,TikTok,5.0,Short-form Video,Medium,Yes,142.33,TikTok Shop/Viral Trend
+USR_0815,27,TikTok,2.8,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0816,16,YouTube,5.0,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0817,59,TikTok,2.0,Short-form Video,High,Yes,144.39,Influencer Recommendation
+USR_0818,20,TikTok,5.2,Trends/Challenges,Low,Yes,42.5,Influencer Recommendation
+USR_0819,45,Instagram,1.4,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0820,45,YouTube,2.2,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0821,32,Instagram,3.8,Reels,Low,No,0.0,None (No Conversion)
+USR_0822,63,YouTube,1.7,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0823,62,Facebook,2.0,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0824,38,TikTok,4.2,Short-form Video,High,Yes,66.72,Influencer Recommendation
+USR_0825,30,TikTok,3.1,Trends/Challenges,Medium,Yes,145.94,Influencer Recommendation
+USR_0826,52,X (Twitter),1.4,Trending Discussions,Medium,No,0.0,None (No Conversion)
+USR_0827,36,Facebook,3.0,Family Updates/News,High,Yes,29.47,Community Group Suggestion
+USR_0828,29,X (Twitter),3.0,Memes/News Updates,Medium,Yes,26.28,Trending Hashtag Promotion
+USR_0829,17,Facebook,5.4,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0830,26,Instagram,2.7,Stories,Medium,Yes,181.12,Targeted Feed Ad
+USR_0831,54,Instagram,2.5,Influencer Posts,Medium,Yes,99.93,Influencer Endorsement
+USR_0832,53,TikTok,1.1,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0833,49,Instagram,0.5,Stories,Low,No,0.0,None (No Conversion)
+USR_0834,53,TikTok,2.3,Short-form Video,Medium,Yes,147.21,Influencer Recommendation
+USR_0835,49,TikTok,1.6,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0836,33,TikTok,2.6,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0837,45,Facebook,1.1,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0838,30,YouTube,2.6,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0839,42,TikTok,1.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0840,49,Facebook,2.4,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0841,53,TikTok,1.4,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0842,48,LinkedIn,1.5,Industry News,Low,No,0.0,None (No Conversion)
+USR_0843,39,Instagram,3.4,Stories,Medium,No,0.0,None (No Conversion)
+USR_0844,30,X (Twitter),3.8,Memes/News Updates,Medium,Yes,101.48,Brand Tweet
+USR_0845,45,YouTube,1.1,Long-form Video,Low,Yes,85.17,Mid-roll Ad
+USR_0846,57,TikTok,2.7,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0847,32,Instagram,2.8,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0848,20,TikTok,5.4,Short-form Video,High,Yes,223.14,Influencer Recommendation
+USR_0849,44,Instagram,1.8,Reels,Medium,No,0.0,None (No Conversion)
+USR_0850,19,Instagram,5.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0851,25,YouTube,2.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0852,32,TikTok,3.8,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0853,25,YouTube,3.3,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0854,32,X (Twitter),3.5,Memes/News Updates,High,Yes,55.65,Trending Hashtag Promotion
+USR_0855,35,TikTok,4.5,Short-form Video,Low,Yes,147.51,Influencer Recommendation
+USR_0856,39,YouTube,2.5,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0857,20,Instagram,6.0,Influencer Posts,High,Yes,23.06,Targeted Feed Ad
+USR_0858,49,YouTube,1.2,Tutorials/Reviews,High,Yes,134.68,Product Review Video
+USR_0859,21,TikTok,3.5,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0860,17,Pinterest,3.1,Visual Moodboards,Low,No,0.0,None (No Conversion)
+USR_0861,28,Facebook,2.4,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0862,58,TikTok,2.3,Trends/Challenges,Medium,Yes,182.0,Influencer Recommendation
+USR_0863,58,Instagram,0.6,Reels,Low,No,0.0,None (No Conversion)
+USR_0864,63,LinkedIn,0.2,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0865,26,Facebook,3.8,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0866,62,Instagram,2.1,Stories,High,No,0.0,None (No Conversion)
+USR_0867,38,Instagram,3.5,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0868,31,Facebook,3.7,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0869,46,Instagram,1.9,Influencer Posts,Medium,Yes,104.38,Influencer Endorsement
+USR_0870,26,X (Twitter),1.8,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0871,31,TikTok,3.0,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0872,23,Instagram,5.2,Reels,Medium,No,0.0,None (No Conversion)
+USR_0873,19,Facebook,3.8,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0874,55,TikTok,2.4,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0875,19,TikTok,3.6,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0876,40,Instagram,1.1,Stories,High,Yes,88.4,Sponsored Story
+USR_0877,18,Instagram,4.6,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0878,47,YouTube,2.3,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0879,18,TikTok,5.2,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0880,42,YouTube,2.4,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0881,44,Facebook,0.5,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0882,47,YouTube,1.2,Long-form Video,Medium,Yes,107.36,Product Review Video
+USR_0883,34,Instagram,3.7,Influencer Posts,High,Yes,35.54,Influencer Endorsement
+USR_0884,36,TikTok,3.7,Trends/Challenges,High,Yes,178.87,Influencer Recommendation
+USR_0885,20,LinkedIn,2.8,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0886,33,Facebook,3.6,Family Updates/News,Medium,No,0.0,None (No Conversion)
+USR_0887,43,YouTube,1.5,Tutorials/Reviews,Medium,Yes,47.72,Mid-roll Ad
+USR_0888,57,Instagram,1.5,Stories,Medium,No,0.0,None (No Conversion)
+USR_0889,37,TikTok,2.4,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0890,36,Facebook,3.3,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0891,21,LinkedIn,4.5,Professional/Career Content,High,No,0.0,None (No Conversion)
+USR_0892,16,YouTube,4.1,Long-form Video,Medium,Yes,30.75,Product Review Video
+USR_0893,20,Facebook,5.6,Family Updates/News,High,Yes,19.4,Community Group Suggestion
+USR_0894,56,Facebook,1.3,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0895,27,Instagram,2.2,Stories,Low,No,0.0,None (No Conversion)
+USR_0896,41,TikTok,1.3,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0897,61,Instagram,1.0,Stories,Low,No,0.0,None (No Conversion)
+USR_0898,49,Instagram,0.5,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0899,64,LinkedIn,1.2,Industry News,Medium,No,0.0,None (No Conversion)
+USR_0900,29,TikTok,4.1,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0901,41,TikTok,2.1,Short-form Video,High,No,0.0,None (No Conversion)
+USR_0902,60,Instagram,0.9,Stories,Medium,Yes,80.57,Sponsored Story
+USR_0903,42,TikTok,1.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0904,24,Instagram,3.6,Influencer Posts,High,Yes,16.32,Influencer Endorsement
+USR_0905,41,Instagram,1.3,Reels,High,Yes,49.94,Sponsored Story
+USR_0906,62,YouTube,2.5,Long-form Video,Medium,Yes,68.52,Product Review Video
+USR_0907,37,Instagram,2.0,Stories,Medium,No,0.0,None (No Conversion)
+USR_0908,62,YouTube,2.4,Tutorials/Reviews,High,Yes,61.76,Product Review Video
+USR_0909,45,Instagram,2.2,Influencer Posts,Medium,Yes,60.25,Influencer Endorsement
+USR_0910,58,Instagram,1.4,Reels,Low,No,0.0,None (No Conversion)
+USR_0911,63,Instagram,2.1,Influencer Posts,High,Yes,88.93,Sponsored Story
+USR_0912,32,YouTube,3.4,Long-form Video,Medium,Yes,133.08,Mid-roll Ad
+USR_0913,41,YouTube,2.3,Tutorials/Reviews,Medium,Yes,163.32,Product Review Video
+USR_0914,51,TikTok,2.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0915,16,TikTok,4.9,Trends/Challenges,High,Yes,99.35,TikTok Shop/Viral Trend
+USR_0916,23,YouTube,4.2,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0917,64,Instagram,1.1,Reels,High,No,0.0,None (No Conversion)
+USR_0918,50,TikTok,1.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0919,30,Facebook,2.9,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0920,62,YouTube,1.2,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0921,37,TikTok,4.3,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0922,29,LinkedIn,2.8,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0923,41,Facebook,1.3,Community Groups,High,Yes,153.62,Community Group Suggestion
+USR_0924,43,Instagram,0.8,Reels,Medium,No,0.0,None (No Conversion)
+USR_0925,38,YouTube,4.2,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0926,29,YouTube,4.1,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0927,39,TikTok,3.8,Short-form Video,High,Yes,39.83,Influencer Recommendation
+USR_0928,17,TikTok,4.3,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0929,60,TikTok,1.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0930,41,YouTube,1.2,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0931,29,TikTok,2.5,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0932,22,Facebook,5.3,Community Groups,High,Yes,42.38,Community Group Suggestion
+USR_0933,18,YouTube,5.6,Tutorials/Reviews,High,No,0.0,None (No Conversion)
+USR_0934,62,Instagram,1.7,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0935,38,YouTube,4.2,Long-form Video,Medium,Yes,240.18,Product Review Video
+USR_0936,61,Instagram,1.7,Reels,Medium,No,0.0,None (No Conversion)
+USR_0937,58,YouTube,1.9,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0938,62,YouTube,1.7,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_0939,60,Instagram,2.4,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0940,33,TikTok,2.2,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0941,53,Instagram,2.4,Stories,Low,No,0.0,None (No Conversion)
+USR_0942,50,Instagram,2.2,Influencer Posts,High,Yes,33.86,Influencer Endorsement
+USR_0943,30,TikTok,2.3,Short-form Video,High,Yes,47.38,Influencer Recommendation
+USR_0944,40,TikTok,2.1,Short-form Video,High,Yes,68.82,Influencer Recommendation
+USR_0945,52,Pinterest,2.2,Visual Moodboards,High,No,0.0,None (No Conversion)
+USR_0946,43,TikTok,2.1,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0947,25,TikTok,4.3,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0948,54,YouTube,2.9,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0949,32,Instagram,2.6,Reels,Medium,Yes,120.1,Influencer Endorsement
+USR_0950,54,Pinterest,1.3,Visual Moodboards,High,Yes,190.01,Visual Search Result
+USR_0951,37,YouTube,4.3,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0952,41,Facebook,1.9,Family Updates/News,Low,No,0.0,None (No Conversion)
+USR_0953,59,Instagram,0.7,Influencer Posts,Low,No,0.0,None (No Conversion)
+USR_0954,40,TikTok,1.1,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0955,32,TikTok,3.4,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0956,28,Facebook,3.8,Family Updates/News,High,No,0.0,None (No Conversion)
+USR_0957,35,Instagram,3.6,Stories,High,No,0.0,None (No Conversion)
+USR_0958,40,TikTok,2.4,Trends/Challenges,Medium,Yes,158.65,TikTok Shop/Viral Trend
+USR_0959,19,Pinterest,3.4,Visual Moodboards,Low,Yes,139.24,Visual Search Result
+USR_0960,25,TikTok,2.6,Trends/Challenges,Low,No,0.0,None (No Conversion)
+USR_0961,18,TikTok,6.1,Trends/Challenges,High,Yes,118.23,TikTok Shop/Viral Trend
+USR_0962,56,Instagram,0.9,Influencer Posts,Low,Yes,355.21,Sponsored Story
+USR_0963,60,Pinterest,1.1,DIY/Product Pins,Low,No,0.0,None (No Conversion)
+USR_0964,33,Instagram,1.8,Reels,Low,No,0.0,None (No Conversion)
+USR_0965,62,Facebook,1.9,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0966,51,Facebook,2.4,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0967,62,Instagram,1.0,Reels,Medium,Yes,27.13,Targeted Feed Ad
+USR_0968,37,YouTube,3.2,Long-form Video,Medium,No,0.0,None (No Conversion)
+USR_0969,49,Instagram,1.8,Stories,Medium,Yes,373.63,Sponsored Story
+USR_0970,62,Instagram,2.5,Influencer Posts,Medium,No,0.0,None (No Conversion)
+USR_0971,23,Facebook,3.3,Community Groups,Medium,No,0.0,None (No Conversion)
+USR_0972,55,LinkedIn,1.0,Professional/Career Content,Medium,No,0.0,None (No Conversion)
+USR_0973,64,YouTube,1.8,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0974,59,TikTok,2.7,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0975,34,Instagram,2.7,Reels,Low,No,0.0,None (No Conversion)
+USR_0976,57,Instagram,0.7,Stories,Medium,Yes,120.37,Targeted Feed Ad
+USR_0977,56,Instagram,1.8,Reels,Low,No,0.0,None (No Conversion)
+USR_0978,52,Instagram,2.0,Stories,High,No,0.0,None (No Conversion)
+USR_0979,21,TikTok,3.5,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0980,41,TikTok,2.7,Short-form Video,Medium,Yes,196.11,TikTok Shop/Viral Trend
+USR_0981,49,TikTok,1.4,Trends/Challenges,Medium,Yes,46.28,Influencer Recommendation
+USR_0982,60,Instagram,1.6,Influencer Posts,Medium,Yes,131.79,Sponsored Story
+USR_0983,21,TikTok,4.7,Trends/Challenges,Medium,No,0.0,None (No Conversion)
+USR_0984,52,Facebook,1.9,Community Groups,Low,No,0.0,None (No Conversion)
+USR_0985,48,Instagram,1.2,Stories,Medium,Yes,295.95,Sponsored Story
+USR_0986,37,X (Twitter),3.7,Memes/News Updates,Low,No,0.0,None (No Conversion)
+USR_0987,36,LinkedIn,2.8,Professional/Career Content,Low,No,0.0,None (No Conversion)
+USR_0988,21,Instagram,4.9,Stories,Medium,Yes,16.11,Influencer Endorsement
+USR_0989,21,Facebook,5.4,Community Groups,Medium,Yes,121.71,Marketplace/Sidebar Ad
+USR_0990,63,YouTube,2.5,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0991,19,YouTube,3.6,Long-form Video,Low,No,0.0,None (No Conversion)
+USR_0992,45,TikTok,1.8,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0993,26,TikTok,4.3,Short-form Video,High,Yes,33.85,Influencer Recommendation
+USR_0994,45,TikTok,1.3,Short-form Video,Medium,No,0.0,None (No Conversion)
+USR_0995,46,TikTok,2.5,Trends/Challenges,High,No,0.0,None (No Conversion)
+USR_0996,39,YouTube,4.4,Tutorials/Reviews,High,Yes,42.44,Product Review Video
+USR_0997,24,YouTube,3.7,Tutorials/Reviews,Medium,No,0.0,None (No Conversion)
+USR_0998,18,TikTok,5.5,Short-form Video,Low,No,0.0,None (No Conversion)
+USR_0999,46,YouTube,1.9,Tutorials/Reviews,Low,No,0.0,None (No Conversion)
+USR_1000,55,Instagram,1.7,Influencer Posts,Low,No,0.0,None (No Conversion)
