@@ -1,0 +1,101 @@
+Student_ID,Major,Year_of_Study,Primary_AI_Tool,Weekly_Usage_Hours,GPA_Impact,Time_Saved_Weekly_Hours,Academic_Integrity_Concern,Satisfaction_Rate
+STU_001,Humanities,Freshman,None,0.0,No Change,0.0,High,3.0
+STU_002,Computer Science,Junior,Perplexity,8.4,Improved,1.2,Low,3.0
+STU_003,Engineering,Junior,Grammarly,12.6,Improved,3.8,Moderate,3.0
+STU_004,Engineering,Junior,ChatGPT,8.9,No Change,5.0,Low,5.0
+STU_005,Natural Sciences,Sophomore,Claude,2.6,No Change,1.2,Moderate,5.0
+STU_006,Natural Sciences,Junior,ChatGPT,2.3,Improved,5.5,Moderate,5.0
+STU_007,Medical,Freshman,Claude,5.0,Improved,1.9,Moderate,4.0
+STU_008,Computer Science,Sophomore,ChatGPT,13.5,Improved,4.2,Low,4.0
+STU_009,Business,Sophomore,ChatGPT,12.0,No Change,1.4,High,5.0
+STU_010,Computer Science,Postgrad,None,0.0,No Change,0.0,Moderate,3.0
+STU_011,Engineering,Senior,ChatGPT,13.5,No Change,2.5,Moderate,4.0
+STU_012,Humanities,Sophomore,Grammarly,3.5,No Change,3.3,Moderate,4.0
+STU_013,Computer Science,Junior,Claude,,No Change,6.3,Moderate,2.0
+STU_014,Engineering,Freshman,Claude,2.0,Improved,3.7,Moderate,4.0
+STU_015,Humanities,Senior,None,0.0,No Change,0.0,Moderate,3.0
+STU_016,Humanities,Senior,None,0.0,No Change,0.0,Moderate,3.0
+STU_017,Engineering,Sophomore,GitHub Copilot,6.4,Improved,2.8,Low,5.0
+STU_018,Humanities,Junior,Grammarly,9.5,Improved,1.6,Moderate,4.0
+STU_019,Natural Sciences,Junior,ChatGPT,2.7,No Change,1.1,Low,5.0
+STU_020,Computer Science,Freshman,ChatGPT,14.0,Improved,4.8,Moderate,5.0
+STU_021,Natural Sciences,Senior,None,0.0,No Change,0.0,Moderate,3.0
+STU_022,Natural Sciences,Junior,GitHub Copilot,14.7,No Change,3.4,High,2.0
+STU_023,Business,Senior,Claude,12.3,Improved,5.6,High,3.0
+STU_024,Computer Science,Junior,Grammarly,13.3,No Change,6.5,High,4.0
+STU_025,Medical,Freshman,ChatGPT,0.9,Improved,5.6,Moderate,2.0
+STU_026,Business,Sophomore,GitHub Copilot,11.2,Improved,6.3,Low,1.0
+STU_027,Computer Science,Freshman,Claude,5.3,No Change,7.6,High,4.0
+STU_028,Computer Science,Senior,Perplexity,14.0,Improved,2.4,Moderate,5.0
+STU_029,Medical,Senior,ChatGPT,12.1,,1.1,Moderate,5.0
+STU_030,Humanities,Senior,None,0.0,No Change,0.0,Low,3.0
+STU_031,Natural Sciences,Sophomore,ChatGPT,12.3,Improved,1.9,Low,4.0
+STU_032,Natural Sciences,Freshman,ChatGPT,4.4,Improved,5.7,Moderate,4.0
+STU_033,Humanities,Senior,GitHub Copilot,11.9,Improved,4.9,Moderate,3.0
+STU_034,Medical,Senior,GitHub Copilot,2.1,Decreased,2.5,High,5.0
+STU_035,Business,Freshman,ChatGPT,13.1,Improved,5.9,High,4.0
+STU_036,Humanities,Sophomore,ChatGPT,12.9,Improved,6.4,Moderate,4.0
+STU_037,Natural Sciences,Freshman,Perplexity,3.7,Improved,2.2,High,4.0
+STU_038,Humanities,Senior,ChatGPT,12.3,No Change,5.3,High,5.0
+STU_039,Medical,Senior,GitHub Copilot,7.2,Improved,6.2,Moderate,5.0
+STU_040,Humanities,Freshman,GitHub Copilot,4.9,No Change,1.8,Moderate,5.0
+STU_041,Natural Sciences,Sophomore,Claude,12.0,No Change,6.7,Low,4.0
+STU_042,Computer Science,Junior,GitHub Copilot,3.8,Decreased,7.8,Moderate,3.0
+STU_043,Engineering,Sophomore,Claude,0.8,Improved,1.8,Moderate,5.0
+STU_044,Engineering,Senior,Perplexity,3.3,Decreased,1.2,High,4.0
+STU_045,Computer Science,Sophomore,ChatGPT,5.3,No Change,3.2,Low,5.0
+STU_046,Engineering,Freshman,Grammarly,13.0,No Change,5.7,Moderate,
+STU_047,Computer Science,Junior,ChatGPT,14.5,No Change,7.7,Low,3.0
+STU_048,Engineering,Junior,ChatGPT,4.5,Improved,3.8,Moderate,4.0
+STU_049,Humanities,Freshman,GitHub Copilot,9.8,No Change,6.0,Moderate,4.0
+STU_050,Business,Sophomore,ChatGPT,6.3,Improved,1.5,Moderate,5.0
+STU_051,Business,Postgrad,ChatGPT,14.7,No Change,5.8,High,5.0
+STU_052,Engineering,Junior,Grammarly,8.3,No Change,5.4,High,2.0
+STU_053,Engineering,Sophomore,ChatGPT,14.1,Improved,1.7,Low,4.0
+STU_054,Medical,Junior,Claude,2.2,Improved,6.4,Moderate,4.0
+STU_055,Humanities,Freshman,None,0.0,No Change,0.0,Low,3.0
+STU_056,Humanities,Freshman,None,0.0,No Change,0.0,Moderate,3.0
+STU_057,Engineering,Sophomore,ChatGPT,14.5,No Change,1.8,High,4.0
+STU_058,Natural Sciences,Junior,ChatGPT,4.3,Improved,,Moderate,4.0
+STU_059,Computer Science,Freshman,ChatGPT,2.1,No Change,6.5,High,5.0
+STU_060,Business,Freshman,Perplexity,6.8,Improved,3.4,High,4.0
+STU_061,Medical,Freshman,Perplexity,11.1,Improved,4.0,Moderate,4.0
+STU_062,Humanities,Junior,Perplexity,5.0,Improved,3.6,Moderate,4.0
+STU_063,Humanities,Freshman,ChatGPT,9.3,Improved,4.5,Low,4.0
+STU_064,Natural Sciences,Senior,,7.9,Improved,3.4,High,5.0
+STU_065,Medical,Senior,Grammarly,6.1,Improved,6.9,Low,4.0
+STU_066,Natural Sciences,Freshman,Grammarly,8.9,Improved,6.8,Moderate,2.0
+STU_067,Engineering,Freshman,GitHub Copilot,4.2,Improved,1.7,Low,4.0
+STU_068,Computer Science,Junior,None,0.0,No Change,0.0,Moderate,3.0
+STU_069,Engineering,Freshman,GitHub Copilot,0.5,No Change,5.4,Moderate,5.0
+STU_070,Engineering,Freshman,ChatGPT,13.9,Improved,6.8,Moderate,2.0
+STU_071,Engineering,Senior,Grammarly,8.3,Improved,6.0,Moderate,4.0
+STU_072,Medical,Junior,ChatGPT,10.9,Improved,4.0,Low,5.0
+STU_073,Medical,Sophomore,GitHub Copilot,11.3,Improved,6.1,Low,5.0
+STU_074,Engineering,Senior,Perplexity,10.2,Improved,7.8,Moderate,4.0
+STU_075,,Senior,ChatGPT,5.8,Improved,2.9,Moderate,4.0
+STU_076,Business,Freshman,ChatGPT,1.5,No Change,6.7,Moderate,5.0
+STU_077,Medical,Freshman,ChatGPT,10.1,Improved,4.8,Low,1.0
+STU_078,Business,Sophomore,GitHub Copilot,5.3,No Change,4.4,Low,3.0
+STU_079,Engineering,Sophomore,ChatGPT,5.1,No Change,4.0,Moderate,4.0
+STU_080,Engineering,Sophomore,GitHub Copilot,12.8,No Change,6.1,Moderate,5.0
+STU_081,Humanities,Junior,Grammarly,10.9,Improved,2.9,Moderate,3.0
+STU_082,Engineering,Junior,ChatGPT,4.9,Improved,7.0,High,4.0
+STU_083,Humanities,Postgrad,GitHub Copilot,5.0,Improved,6.8,High,4.0
+STU_084,Medical,Freshman,ChatGPT,6.4,No Change,1.6,High,4.0
+STU_085,Business,Sophomore,Claude,6.3,No Change,7.2,High,5.0
+STU_086,Engineering,Sophomore,Perplexity,4.8,Decreased,2.7,Moderate,3.0
+STU_087,Medical,Senior,Grammarly,2.3,Improved,4.3,Moderate,1.0
+STU_088,Humanities,Freshman,ChatGPT,6.6,No Change,5.3,Moderate,5.0
+STU_089,Computer Science,Freshman,Claude,14.1,Improved,3.7,Moderate,4.0
+STU_090,Computer Science,Sophomore,ChatGPT,10.3,No Change,1.2,,4.0
+STU_091,Computer Science,Sophomore,ChatGPT,13.6,Improved,7.0,Low,2.0
+STU_092,Humanities,Sophomore,Grammarly,9.4,Improved,2.3,Moderate,4.0
+STU_093,Natural Sciences,Freshman,GitHub Copilot,,Improved,2.5,Moderate,3.0
+STU_094,Business,Senior,ChatGPT,8.4,Improved,6.6,Low,3.0
+STU_095,Computer Science,Sophomore,Grammarly,0.5,Improved,3.4,Low,5.0
+STU_096,Business,Senior,GitHub Copilot,4.7,No Change,7.2,Moderate,4.0
+STU_097,Medical,Junior,Claude,6.7,Improved,5.9,Moderate,4.0
+STU_098,Humanities,Freshman,ChatGPT,8.9,Improved,2.9,Low,2.0
+STU_099,Medical,Postgrad,ChatGPT,10.0,Improved,1.1,Moderate,4.0
+STU_100,Medical,Senior,Perplexity,7.2,Improved,7.6,Moderate,3.0
